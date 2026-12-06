@@ -1,0 +1,32 @@
+{
+  "topic": "Small balcony garden ideas",
+  "language": "hinglish",
+  "beats": [
+    {
+      "type": "hook",
+      "vo": "Chhota balcony hai? Phir bhi yahan poora garden ban sakta hai.",
+      "category": "garden",
+      "eyebrow": "Home gardening",
+      "headline": "Chhota balcony, bada garden"
+    },
+    {
+      "type": "stat",
+      "vo": "Vertical planters se aap sirf do square feet mein das se zyada paudhe laga sakte ho.",
+      "category": "garden",
+      "hero_stat": "10+",
+      "support": "plants in just 2 sq ft"
+    },
+    {
+      "type": "word",
+      "vo": "Aur sabse zaroori cheez? Roshni. Dhoop wali jagah pehle chuno.",
+      "category": "interiors",
+      "hero_word": "Light"
+    },
+    {
+      "type": "cta",
+      "vo": "Aise aur ideas ke liye follow karo.",
+      "category": "architecture",
+      "headline": "Follow for more home ideas"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+jobs/*
+!jobs/.gitkeep
+library/footage/*
+!library/footage/.gitkeep
+library/cache/*
+!library/cache/.gitkeep
+library/music/*.mp3
+library/music/*.wav
+brands/*/fonts/*.ttf
+brands/*/fonts/*.otf
+*.mp4
+*.mov

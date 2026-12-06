@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "reel-studio script",
+  "type": "object",
+  "required": ["topic", "language", "beats"],
+  "properties": {
+    "topic": { "type": "string", "minLength": 1 },
+    "language": { "type": "string", "description": "e.g. hinglish, en-IN, hi-IN" },
+    "voice": { "type": "string", "description": "edge-tts voice name, optional" },
+    "beats": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "required": ["type", "vo", "category"],
+        "properties": {
+          "type": { "enum": ["hook", "point", "stat", "word", "cta"] },
+          "vo": { "type": "string", "minLength": 1, "description": "voice-over text for this beat" },
+          "category": { "type": "string", "description": "folder name under library/footage" },
+          "headline": { "type": "string" },
+          "support": { "type": "string" },
+          "eyebrow": { "type": "string" },
+          "hero_stat": { "type": "string" },
+          "hero_word": { "type": "string" }
+        },
+        "allOf": [
+          { "if": { "properties": { "type": { "const": "stat" } } }, "then": { "required": ["hero_stat"] } },
+          { "if": { "properties": { "type": { "const": "word" } } }, "then": { "required": ["hero_word"] } }
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

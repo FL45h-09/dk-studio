@@ -1,0 +1,30 @@
+{
+  "name": "tue",
+  "css": "tue-base.css",
+  "logo": "logo.svg",
+  "canvas": { "width": 1080, "height": 1920, "fps": 30 },
+  "colors": {
+    "accent": "#1D4ED8",
+    "background": "TODO: ask user",
+    "text": "TODO: ask user",
+    "muted": "TODO: ask user"
+  },
+  "fonts": {
+    "headline": { "family": "Manrope", "weights": [600, 700, 800] },
+    "body": { "family": "DM Sans", "weights": [400, 500, 700], "italic": [500] },
+    "serif": { "family": "Instrument Serif", "weights": [400], "italic": [400] }
+  },
+  "type_scale": {
+    "beat_headline": { "size_px": 96, "weight": 800, "line_height": 1.03, "letter_spacing_em": -0.03 },
+    "hero_stat": { "size_px": 220, "min_px": 110, "max_px": 230, "weight": 800, "tabular_nums": true },
+    "support_line": { "size_px": 44, "standard_body_px": 32 },
+    "meta_eyebrow": { "size_px": 28, "uppercase": true, "letter_spacing_em": 0.12 },
+    "hero_serif_word": { "size_px": 230, "min_px": 130, "max_px": 230, "style": "italic", "color": "#1D4ED8" }
+  },
+  "safe_zones_px": {
+    "reels": { "top": 220, "bottom": 420, "left": 60, "right": 120 },
+    "shorts": { "top": 220, "bottom": 460, "left": 60, "right": 120 },
+    "note": "Approximate. Verify against current Instagram and YouTube UI overlays before relying on them."
+  },
+  "logo_placement": "TODO: ask user (corner, end card, or both)"
+}
