@@ -18,7 +18,13 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install --upgrade pip
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 
+Write-Host "Installing Chromium for overlay rendering (one-time, ~150 MB)..."
+.\.venv\Scripts\python.exe -m playwright install chromium
+
 Write-Host "Creating folders..."
-New-Item -ItemType Directory -Force library\footage, library\music, library\cache, jobs, brands\tue\fonts | Out-Null
+New-Item -ItemType Directory -Force library\footage, library\music, library\sfx, library\cache, jobs, brands\tue\fonts | Out-Null
+
+Write-Host "Generating placeholder sound effects..."
+.\.venv\Scripts\python.exe cli.py sfx-bootstrap
 
 Write-Host "Done. Activate with: .\.venv\Scripts\Activate.ps1  then run: python cli.py doctor"

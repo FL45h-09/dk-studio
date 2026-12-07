@@ -2,8 +2,9 @@
 
 Drop these files here (they are not generated):
 
-- `logo.svg`
-- `tue-base.css` (your v1 type scale; used to render overlay PNGs)
-- `fonts/` with Manrope, DM Sans and Instrument Serif TTF files (all free Google Fonts, OFL)
+- `fonts/` with Manrope, DM Sans and Instrument Serif TTF files (free Google Fonts, OFL). Files are matched by name
+  (e.g. `Manrope[wght].ttf`, `DMSans-Italic[opsz,wght].ttf`, `InstrumentSerif-Italic.ttf`).
+- `logo.svg` (optional; placement set by `logo_placement` in `brand.json`: `cta`, `corner`, `both`, `none`)
 
-Fill the `TODO` entries in `brand.json` (background, text, muted, logo placement).
+Overlays are generated from `brand.json` (type scale, colors, safe zones), so `brand.json` is the single
+source of truth. Fill the `TODO` colors; until then readable defaults are used and the run logs a note.

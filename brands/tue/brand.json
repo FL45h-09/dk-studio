@@ -1,13 +1,13 @@
 {
   "name": "tue",
-  "css": "tue-base.css",
   "logo": "logo.svg",
   "canvas": { "width": 1080, "height": 1920, "fps": 30 },
   "colors": {
     "accent": "#1D4ED8",
-    "background": "TODO: ask user",
-    "text": "TODO: ask user",
-    "muted": "TODO: ask user"
+    "background": "TODO: ask user (card behind hero stat / hero word; default #F8FAFC)",
+    "text": "TODO: ask user (text on the card; default #0B1220)",
+    "on_video": "#FFFFFF",
+    "caption_highlight": "TODO: ask user (active caption word; default = light tint of accent)"
   },
   "fonts": {
     "headline": { "family": "Manrope", "weights": [600, 700, 800] },
@@ -26,5 +26,6 @@
     "shorts": { "top": 220, "bottom": 460, "left": 60, "right": 120 },
     "note": "Approximate. Verify against current Instagram and YouTube UI overlays before relying on them."
   },
-  "logo_placement": "TODO: ask user (corner, end card, or both)"
+  "logo_placement": "cta",
+  "logo_placement_options": ["cta", "corner", "both", "none"]
 }

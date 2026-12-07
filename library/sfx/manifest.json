@@ -1,0 +1,4 @@
+{
+  "_comment": "role -> file. Roles: whoosh (beat cuts), pop (text reveals), hit (hero stat), tick (shot changes). peak_s = seconds into the sample where the main hit lands. Run `python cli.py sfx-bootstrap` for generated placeholders, or add real free-license sounds and record source + license here.",
+  "sounds": {}
+}

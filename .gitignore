@@ -10,6 +10,8 @@ library/cache/*
 !library/cache/.gitkeep
 library/music/*.mp3
 library/music/*.wav
+library/sfx/*.wav
+library/sfx/*.mp3
 brands/*/fonts/*.ttf
 brands/*/fonts/*.otf
 *.mp4
